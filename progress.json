@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:51:15.434Z",
+  "generated_at": "2026-12-25T23:41:59.331Z",
   "items": {
     "problem:17": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-24T00:51:14.468Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:193": {
+      "kind": "problem",
+      "id": "193",
+      "title": "Compute Confusion Matrix with Normalization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/193",
+      "path": "problems/0193-compute-confusion-matrix-with-normalization",
+      "first_solved_at": "2026-12-25T23:41:58.485Z",
+      "last_pushed_at": "2026-12-25T23:41:58.485Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
