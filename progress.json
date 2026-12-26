@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:18:11.631Z",
+  "generated_at": "2026-12-26T04:20:02.529Z",
   "items": {
     "problem:17": {
       "kind": "problem",
@@ -62,9 +62,9 @@
       "url": "https://www.deep-ml.com/problems/173",
       "path": "problems/0173-implement-k-nearest-neighbors",
       "first_solved_at": "2026-12-26T04:16:33.019Z",
-      "last_pushed_at": "2026-12-26T04:18:10.836Z",
+      "last_pushed_at": "2026-12-26T04:20:01.667Z",
       "language": "python",
-      "lines": 24
+      "lines": 25
     }
   }
 }

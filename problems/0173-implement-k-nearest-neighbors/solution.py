@@ -14,11 +14,12 @@ def k_nearest_neighbors(points, query_point, k):
         When distances are tied, points appearing earlier in the input list come first.
     """
     distances = []
-    query_point = np.array(query_point)
+    query = np.array(query_point)
+
     for point in points:
-        cur_point = np.array(point)
-        dis = np.sum((query_point - cur_point) ** 2)
-        distances.append((dis, point))
-    
-    distances.sort()
+        squared_distance = np.sum((query - point) ** 2)
+        distances.append((squared_distance, point))
+
+    distances.sort(key=lambda item: item[0])
+
     return [point for _, point in distances[:k]]
