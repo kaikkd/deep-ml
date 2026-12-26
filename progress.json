@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:41:59.331Z",
+  "generated_at": "2026-12-26T04:16:34.246Z",
   "items": {
     "problem:17": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-25T23:41:58.485Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:173": {
+      "kind": "problem",
+      "id": "173",
+      "title": "Implement K-Nearest Neighbors",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/173",
+      "path": "problems/0173-implement-k-nearest-neighbors",
+      "first_solved_at": "2026-12-26T04:16:33.019Z",
+      "last_pushed_at": "2026-12-26T04:16:33.019Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
